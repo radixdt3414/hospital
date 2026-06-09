@@ -1,0 +1,13 @@
+<div>
+    <form [formGroup]="loginForm" (submit)="submitLoginForm()">
+        <div>
+            <label>Username</label>
+            <input  formControlName="username">
+        </div>
+        <div>
+            <label>password</label>
+            <input formControlName="password">
+        </div>
+        <button matButton="filled">Login</button>
+    </form>
+</div>
